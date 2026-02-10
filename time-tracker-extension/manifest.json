@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Snap",
+  "version": "1.0.0",
+  "description": "Track time spent on websites with history and alerts",
+  "permissions": [
+    "tabs",
+    "storage",
+    "alarms",
+    "notifications"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Website Time Tracker",
+    "default_icon": "images/image.png"
+  },
+  "icons": {
+    "16": "images/image.png",
+    "48": "images/image.png",
+    "128": "images/image.png"
+  },
+  "minimum_chrome_version": "88"
+}
